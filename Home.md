@@ -1,3 +1,3 @@
 Welcome to the KinesisBLE wiki!
 
-The details provided here will always apply to the latest release unless stated otherwise.
+- [v5 Board nrf52840 - Release 1.x](https://github.com/sysdevmike/KinesisBLE/wiki/V5--nRF52840---USB-Bluetooth-Hot-switching)
