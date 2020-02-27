@@ -1,5 +1,6 @@
-[Components](https://github.com/sysdevmike/KinesisBLE/wiki/Components)
-Build Instructions
-Installing Firmware
-Config
-Extra Features
+- [Components](https://github.com/sysdevmike/KinesisBLE/wiki/Components)
+- [Build Instructions](https://github.com/sysdevmike/KinesisBLE/wiki/Build)
+- [Installing Firmware](https://github.com/sysdevmike/KinesisBLE/wiki/Flashing-Firmware)
+- [Config](https://github.com/sysdevmike/KinesisBLE/wiki/User-Config)
+- [Extra Features](https://github.com/sysdevmike/KinesisBLE/wiki/Extra-Features)
+- [Notes](https://github.com/sysdevmike/KinesisBLE/wiki/Notes)
